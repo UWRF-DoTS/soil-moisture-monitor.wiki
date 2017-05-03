@@ -2,7 +2,6 @@ Welcome to the Soil Monitor Wiki!
 
 Included is a step-by-step guide of how to setup the monitor yourself.
 
-
 ## Step 1: Setup the Soil Moisture Sensor
 
 DFRobot provides a [wiki page](https://www.dfrobot.com/wiki/index.php/Capacitive_Soil_Moisture_Sensor_SKU:SEN0193), describing how to integrate the sensor with the Arduino, and how to calibrate it. It should work after the calibration is done, and you can then modify the code to suit your preferences.  The calibration asks you to establish an AIR_VALUE, as the value of the sensor when left by itself, a WATER_VALUE, when the sensor is submerged in water, and an INTERVALS value for a set of 3 states, WET, DRY, and AIR.
